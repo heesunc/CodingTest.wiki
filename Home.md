@@ -1,1 +1,1 @@
-Welcome to the Baekjoon wiki!
+백준 풀면서 C# 관련 내용 정리!
